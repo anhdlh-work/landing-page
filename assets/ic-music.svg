@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon / Music / 24">
+<path id="Note stems and beam" d="M16.9998 14.9999L16.9249 5.19598L16.9011 2.07142L5.91585 4.26847V15.803M5.99984 7.49989L16.9249 5.19598" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#E854B2"/>
+<mask id="stroke0_0_202" fill="white">
+<path d="M7 17C7 18.1046 5.88071 19 4.5 19C3.11929 19 2 18.1046 2 17C2 15.8954 3.11929 15 4.5 15C5.88071 15 7 15.8954 7 17Z"/>
+</mask>
+<ellipse id="Left note head" cx="4.5" cy="17" rx="2.5" ry="2" stroke-width="3" stroke="#E854B2" mask="url(#stroke0_0_202)"/>
+<mask id="stroke1_0_202" fill="white">
+<path d="M18 16C18 17.1046 16.8807 18 15.5 18C14.1193 18 13 17.1046 13 16C13 14.8954 14.1193 14 15.5 14C16.8807 14 18 14.8954 18 16Z"/>
+</mask>
+<ellipse id="Left note head_2" cx="15.5" cy="16" rx="2.5" ry="2" stroke-width="3" stroke="#E854B2" mask="url(#stroke1_0_202)"/>
+</g>
+</svg>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GooPay – Một chạm thanh toán, kết nối mọi trải nghiệm</title>
+  <meta name="description" content="Thanh toán, mua sắm, đi lại, giải trí và tích điểm cùng GooPay - Tiện lợi hơn mỗi ngày!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="page__bg" aria-hidden="true"></div>
+    <img class="page__glow page__glow--1" src="assets/ellipse-1.svg" alt="" aria-hidden="true" />
+    <img class="page__glow page__glow--2" src="assets/ellipse-2.svg" alt="" aria-hidden="true" />
+
+    <!-- Header -->
+    <header class="header">
+      <a class="header__logo" href="/" aria-label="GooPay – Trang chủ">
+        <img src="assets/logo.png" alt="GooPay" />
+      </a>
+      <div class="account">
+        <button class="login-btn" type="button">
+          <img class="login-btn__icon" src="assets/ic-user.svg" width="24" height="24" alt="" />
+          <span class="login-btn__avatar" hidden><img src="assets/avatar.png" width="24" height="24" alt="" /></span>
+          <span class="login-btn__label">Đăng nhập</span>
+          <img class="login-btn__chevron" src="assets/ic-chevron-down.svg" width="24" height="24" alt="" hidden />
+        </button>
+        <div class="account-menu" id="account-menu" role="menu" hidden>
+          <button class="account-menu__item" type="button" role="menuitem" data-action="logout">
+            <img src="assets/ic-logout.svg" width="24" height="24" alt="" />
+            <span>Đăng xuất</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Hero -->
+      <section class="hero">
+        <h1 class="hero__title">
+          <span class="text-grad-orange">MỘT CHẠM THANH TOÁN</span>
+          <span class="text-grad-blue">KẾT NỐI MỌI TRẢI NGHIỆM</span>
+        </h1>
+        <p class="hero__desc">Thanh toán, mua sắm, đi lại, giải trí và tích điểm cùng GooPay - Tiện lợi hơn mỗi ngày!</p>
+      </section>
+
+      <!-- Promo cards -->
+      <div class="promo" data-repeat="7">
+        <div class="promo__track">
+          <a class="promo-card" href="#">
+            <span class="promo-card__label">
+              <img src="assets/promo-icon.png" alt="" />
+              <span>Nạp tiền điện thoại chỉ trong vài chạm</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Services heading -->
+      <section class="services-head">
+        <h2 class="services-head__title">
+          <span class="text-grad-orange">Hơn 100+</span> <span class="text-grad-blue">tiện ích</span><br />
+          <span class="text-grad-blue">đang chờ bạn khám phá</span>
+        </h2>
+        <p class="services-head__desc">Chần chờ gì nữa mau khám phá ngay bên dưới</p>
+      </section>
+
+      <!-- Categories -->
+      <section class="categories" aria-label="Danh mục tiện ích">
+        <article class="cat cat--blue" style="--cat-img: url(assets/card-phone.jpg)">
+          <h3 class="cat__title"><img src="assets/ic-smartphone.svg" width="20" height="20" alt="" />Điện thoại &amp; Hóa đơn</h3>
+          <p class="cat__desc">Nạp tiền, mua thẻ, thanh toán hoá đơn chỉ trong một chạm. Cuộc sống tiện lợi, mọi việc nhẹ nhàng.</p>
+          <ul class="cat__apps">
+            <li><a class="app-item" href="#"><img src="assets/app-nap-dien-thoai.png" alt="" /><span>Nạp điện thoại</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-mua-ma-the.png" alt="" /><span>Mua mã thẻ</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-hoa-don-nuoc.png" alt="" /><span>Hóa đơn nước</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-hoa-don-dien.png" alt="" /><span>Hóa đơn điện</span></a></li>
+          </ul>
+          <span class="cat__indicator" aria-hidden="true"><i class="is-active"></i><i></i></span>
+        </article>
+
+        <article class="cat cat--orange" style="--cat-img: url(assets/card-travel.jpg)">
+          <h3 class="cat__title"><img src="assets/ic-bus.svg" width="20" height="20" alt="" />Di chuyển &amp; Du lịch</h3>
+          <p class="cat__desc">Vé xe, máy bay, Metro, khách sạn – mọi hành trình sẵn sàng trong tay. Chỉ việc xách balo và lên đường.</p>
+          <ul class="cat__apps">
+            <li><a class="app-item" href="#"><img src="assets/app-ve-xe-khach.png" alt="" /><span>Vé xe khách</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-ve-may-bay.png" alt="" /><span>Vé máy bay</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-metro.png" alt="" /><span>Metro</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-dat-phong.png" alt="" /><span>Đặt phòng</span></a></li>
+          </ul>
+        </article>
+
+        <article class="cat cat--green" style="--cat-img: url(assets/card-finance.jpg)">
+          <h3 class="cat__title"><img src="assets/ic-shield-dollar.svg" width="20" height="20" alt="" />Tài chính</h3>
+          <p class="cat__desc">Mua trước, trả sau linh hoạt, chủ động chi tiêu theo cách của bạn. Điều bạn muốn, không cần chờ đợi.</p>
+          <ul class="cat__apps">
+            <li><a class="app-item" href="#"><img src="assets/app-mua-truoc-tra-sau.png" alt="" /><span>Mua trước trả sau</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-chung-khoan.png" alt="" /><span>Chứng khoán</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-vay-tieu-dung.png" alt="" /><span>Vay tiêu dùng</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-mo-tk-ngan-hang.png" alt="" /><span>Mở TK ngân hàng</span></a></li>
+          </ul>
+        </article>
+
+        <article class="cat cat--yellow" style="--cat-img: url(assets/card-ecom.jpg)">
+          <h3 class="cat__title"><img src="assets/ic-cart.svg" width="20" height="20" alt="" />Thương mại điện tử</h3>
+          <p class="cat__desc">Mua trước, trả sau linh hoạt, chủ động chi tiêu theo cách của bạn. Điều bạn muốn, không cần chờ đợi.</p>
+          <ul class="cat__apps">
+            <li><a class="app-item" href="#"><img src="assets/app-funong.png" alt="" /><span>Funong<br />Nông sản</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-mua-sam.png" alt="" /><span>Mua sắm tiết kiệm</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-thoi-trang.png" alt="" /><span>Quần áo thời trang</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-di-cho.png" alt="" /><span>Đi chợ online</span></a></li>
+          </ul>
+        </article>
+
+        <article class="cat cat--teal" style="--cat-img: url(assets/card-insurance.jpg)">
+          <h3 class="cat__title"><img src="assets/ic-shield-tick.svg" width="20" height="20" alt="" />Bảo hiểm</h3>
+          <p class="cat__desc">Mua trước, trả sau linh hoạt, chủ động chi tiêu theo cách của bạn. Điều bạn muốn, không cần chờ đợi.</p>
+          <ul class="cat__apps">
+            <li><a class="app-item" href="#"><img src="assets/app-bh-pvi.png" alt="" /><span>Bảo hiểm PVI</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-tnds-xe-may.png" alt="" /><span>TNDS Xe máy</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-tnds-oto.png" alt="" /><span>TNDS Xe ô tô</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-bh-tai-nan.png" alt="" /><span>Bảo hiểm tai nạn</span></a></li>
+          </ul>
+        </article>
+
+        <article class="cat cat--pink" style="--cat-img: url(assets/card-entertain.jpg)">
+          <h3 class="cat__title"><img src="assets/ic-music.svg" width="20" height="20" alt="" />Giải trí</h3>
+          <p class="cat__desc">Công viên, sự kiện, concert – vé đã sẵn trong tay. Cuối tuần nào cũng là một ngày đáng nhớ.</p>
+          <ul class="cat__apps">
+            <li><a class="app-item" href="#"><img src="assets/app-ve-vui-choi.png" alt="" /><span>Vé khu vui chơi</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-ve-vui-choi.png" alt="" /><span>Vé sự kiện</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-ve-xem-phim.png" alt="" /><span>Vé xem phim</span></a></li>
+            <li><a class="app-item" href="#"><img src="assets/app-ve-xem-phim.png" alt="" /><span>Mua vé concert</span></a></li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Banner carousel -->
+      <section class="carousel" aria-label="Ưu đãi">
+        <div class="carousel__track" data-repeat="7">
+          <a class="banner" href="#"><img src="assets/banner.png" alt="Một chạm thanh toán, vạn dặm an tâm." /></a>
+        </div>
+        <div class="carousel__dots" role="tablist" aria-label="Chọn banner"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <img class="footer__logo" src="assets/logo.png" alt="GooPay" />
+          <p class="footer__copy">Bản quyền © 2026 | Công ty cổ phần Thanh toán trực tuyến Toàn Cầu.</p>
+        </div>
+        <div class="footer__stores">
+          <a href="#" aria-label="Tải trên App Store"><img src="assets/app-store.png" alt="Download on the App Store" /></a>
+          <a href="#" aria-label="Tải trên Google Play"><img src="assets/play-store.png" alt="Download on the Play Store" /></a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Popup đăng ký / đăng nhập (desktop: giữa màn hình, mobile: bottom sheet) -->
+  <div class="auth-modal" id="auth-modal" hidden>
+    <div class="auth-modal__overlay" data-close></div>
+    <div class="auth-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <button class="auth-modal__close" type="button" aria-label="Đóng" data-close>
+        <img src="assets/ic-close.svg" width="20" height="20" alt="" />
+      </button>
+      <div class="auth-modal__body"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

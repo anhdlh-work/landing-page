@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon / Shopping Cart / 24">
+<path id="Cart outline" d="M2 3H3.74118C4.07059 3 4.35294 3.22588 4.42824 3.54588L6.07529 10.3694C6.26353 11.16 6.96941 11.7059 7.77882 11.7059H15.1765C15.9576 11.7059 16.6353 11.1694 16.8235 10.4071L18 5.82353H4.98353M6.91722 13.7467H16.329" stroke-width="1.41176" stroke-linecap="round" stroke-linejoin="round" stroke="#FFBA1A"/>
+<circle id="Wheel / Left" cx="9.18756" cy="16.1876" r="1.18756" stroke-width="1.42507" stroke="#FFBA1A"/>
+<circle id="Wheel / Right" cx="14.1876" cy="16.1876" r="1.18756" stroke-width="1.42507" stroke="#FFBA1A"/>
+</g>
+</svg>
