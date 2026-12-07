@@ -274,7 +274,7 @@ ul { list-style: none; }
   .hero__desc { width: 100%; font-size: var(--body-s-size); line-height: var(--body-s-lh); letter-spacing: var(--body-s-ls); }
 
   .promo { margin-top: 24px; }
-  .promo__track { height: auto; padding: 0 16px; }
+  .promo__track { height: 220px; padding: 0 16px; } /* = chiều cao card khi hover, tránh layout nhảy */
 
   .services-head { margin-top: 24px; padding: 0 16px; }
   .services-head__title { font-weight: 700; line-height: 28.122px; letter-spacing: -1.3467px; }
@@ -500,3 +500,12 @@ body.modal-open { overflow: hidden; }
 }
 .btn-secondary:hover { background: #f7f7f7; }
 .btn-secondary:active { background: #efefef; }
+
+/* Kéo bằng chuột (main.js › enableDragScroll) */
+@media (hover: hover) and (pointer: fine) {
+  .carousel__track, .promo { cursor: grab; }
+}
+.carousel__track.is-dragging, .promo.is-dragging {
+  cursor: grabbing; scroll-snap-type: none; scroll-behavior: auto; user-select: none;
+}
+.carousel__track.is-dragging a, .promo.is-dragging a { pointer-events: none; }

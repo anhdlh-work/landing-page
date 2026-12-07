@@ -6,6 +6,62 @@ document.querySelectorAll('[data-repeat]').forEach((el) => {
   for (let i = 1; i < n; i++) track.appendChild(tpl.cloneNode(true));
 });
 
+// Kéo bằng chuột để cuộn ngang (cảm ứng đã cuộn sẵn nên chỉ xử lý chuột)
+function enableDragScroll(el) {
+  let startX = 0, startLeft = 0, dragging = false, moved = false;
+
+  el.addEventListener('dragstart', (e) => e.preventDefault()); // chặn kéo ảnh/link mặc định
+
+  el.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    dragging = true; moved = false;
+    startX = e.clientX; startLeft = el.scrollLeft;
+  });
+
+  el.addEventListener('pointermove', (e) => {
+    if (!dragging) return;
+    const dx = e.clientX - startX;
+    if (!moved && Math.abs(dx) < 5) return; // ngưỡng nhỏ để vẫn bấm được link
+    if (!moved) {
+      moved = true;
+      el.setPointerCapture(e.pointerId);
+      el.classList.add('is-dragging');
+      // Tắt snap + cuộn mượt trong lúc kéo để vị trí bám theo chuột ngay lập tức.
+      el.style.scrollSnapType = 'none';
+      el.style.scrollBehavior = 'auto';
+    }
+    el.scrollLeft = startLeft - dx;
+  });
+
+  const end = (e) => {
+    if (!dragging) return;
+    dragging = false;
+    if (!moved) return;
+    if (el.hasPointerCapture(e.pointerId)) el.releasePointerCapture(e.pointerId);
+    el.classList.remove('is-dragging');
+    // Cuộn mượt tới thẻ gần nhất, rồi bật lại snap khi đã tới nơi.
+    const track = el.matches('.promo') ? el.firstElementChild : el;
+    const items = Array.from(track.children);
+    const base = items[0].offsetLeft;
+    const max = el.scrollWidth - el.clientWidth;
+    const target = items
+      .map((it) => Math.min(it.offsetLeft - base, max))
+      .reduce((best, x) => (Math.abs(x - el.scrollLeft) < Math.abs(best - el.scrollLeft) ? x : best), 0);
+    el.style.scrollBehavior = '';
+    el.scrollTo({ left: target, behavior: 'smooth' });
+    setTimeout(() => { el.style.scrollSnapType = ''; }, 400);
+  };
+  el.addEventListener('pointerup', end);
+  el.addEventListener('pointercancel', end);
+
+  // Vừa kéo xong thì không tính là bấm vào banner/thẻ.
+  el.addEventListener('click', (e) => {
+    if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
+  }, true);
+}
+
+document.querySelectorAll('.carousel__track, .promo').forEach(enableDragScroll);
+
 // Banner carousel: chấm chỉ báo đồng bộ với vị trí cuộn
 (function initCarousel() {
   const track = document.querySelector('.carousel__track');
