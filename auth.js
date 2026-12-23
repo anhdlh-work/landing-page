@@ -513,6 +513,27 @@ const Auth = (() => {
     store.set('gp.session', { phone });
     renderHeader();
     close();
+    showToast('Đăng nhập thành công');
+  }
+
+  /* ---- Toast ---- */
+  let toastTimer;
+  function showToast(message) {
+    let el = document.querySelector('.toast');
+    if (!el) {
+      el = document.createElement('div');
+      el.className = 'toast';
+      el.setAttribute('role', 'status');
+      el.setAttribute('aria-live', 'polite');
+      el.innerHTML = '<span class="toast__icon" aria-hidden="true"><img src="assets/ic-check.svg" width="12" height="12" alt="" /></span><span class="toast__text"></span>';
+      document.body.appendChild(el);
+    }
+    el.querySelector('.toast__text').textContent = message;
+    clearTimeout(toastTimer);
+    el.classList.remove('is-visible');
+    void el.offsetWidth; // chạy lại hiệu ứng nếu toast đang hiện
+    el.classList.add('is-visible');
+    toastTimer = setTimeout(() => el.classList.remove('is-visible'), 3000);
   }
 
   /* ---- Wiring ---- */
