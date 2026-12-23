@@ -1,6 +1,6 @@
-# GooPay Landing Page
+# Landing Page
 
-Trang chủ GooPay dựng từ thiết kế Figma **Goopay Website**, gồm luồng đăng ký / đăng nhập và đăng xuất. Dự án là HTML/CSS/JS thuần, không cần bước build.
+Landing Page dựng từ thiết kế trên Figma, gồm luồng đăng ký / đăng nhập và đăng xuất. Dự án là HTML/CSS/JS thuần, không cần bước build.
 
 ## Chạy thử
 
